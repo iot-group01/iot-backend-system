@@ -11,3 +11,4 @@ const getSensors = () => {
 };
 
 module.exports = { getSensors };
+// ดีๆๆ
