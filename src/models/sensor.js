@@ -1,5 +1,5 @@
 // src/models/sensor.js
-
+a = onabort;
 // Mock data สำหรับเซ็นเซอร์
 const sensors = [
   { id: 1, type: "Temperature", value: 25.5 },
